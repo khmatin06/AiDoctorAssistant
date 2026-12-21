@@ -144,3 +144,4 @@ None of that is hard to *add* on top of this structure — the point of the
 layered architecture (Controllers → Services → Repositories, with an
 `IAiService` seam) is that each of these can be swapped in without touching
 the rest of the app.
+# AiDoctorAssistant
