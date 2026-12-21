@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!--
+    NOTE: This project intentionally uses ZERO external NuGet packages so it builds and runs
+    anywhere immediately (offline-safe). Swagger/EF Core/Npgsql etc. can be added later with:
+      dotnet add package Swashbuckle.AspNetCore
+      dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+    See database/README.md for how to swap InMemory repositories for real SQL ones.
+  -->
+</Project>
